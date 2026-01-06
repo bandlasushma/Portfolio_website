@@ -9,4 +9,4 @@ npm install
 npm run dev
 ```
 
-Repository: https://github.com/khanisherigidindla/Portfolio
+
